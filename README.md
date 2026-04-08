@@ -1,7 +1,9 @@
 # Unidad-2---Apuntes
 TEMA
  Graficación2D
+
 2.1 TRANSFORMACION BIDIMENSIONAL 
+
 Se aplica una traslación en un objeto para cambiar su posición a lo largo de la trayectoria de una línea recta de
 una dirección de coordenadas a otra. Convertimos un punto bidimensional al agregar las distancias de
 traslación, tx y ty la posición de coordenadas original (x,y)
